@@ -1,0 +1,79 @@
+{% extends "base.html" %}
+{% from "_form_macros.html" import render_field %}
+
+{% block content %}
+
+<div class="user-profile">
+  <div class="page-header">
+    <h2>User Profile</h2>
+    {% if current_user.role == "admin" %}
+    <a href="{{ url_for('members.all_members') }}"><h3>Members List</h3></a>
+    {% endif %}
+  </div>
+
+  <div class="row">
+    {% if not member %}
+      {% if current_user.email_confirmed %}   
+    <div class="col-sm-10">
+      <h3><a href="{{ url_for('members.member_register') }}">Become a Member</a></h3>
+    </div>
+      {% else %}
+    <div class="col-sm-10">
+      <h4><a href="{{ url_for('users.resend_email_confirmation') }}">Resend Email Confirmation & Apply for Membership</a></h4>
+    </div>      
+      {% endif %}
+    {% endif %}
+    <div class="col-sm-6">
+      <div class="panel panel-primary">
+        <div class="panel-heading">Email Address</div>
+        <div class="panel-body">{{current_user.email}}</div>
+      </div>
+
+      <div class="panel panel-info">
+        <div class="panel-heading">Account Actions</div>
+        <div class="panel-body"><a href="{{ url_for('users.user_email_change') }}">Change Email Address</a></div>
+        <div class="panel-body"><a href="{{ url_for('users.user_password_change') }}">Change Password</a></div>
+        {% if not current_user.email_confirmed %}
+          <div class="panel-body"><a href="{{ url_for('users.resend_email_confirmation') }}">Resend Email Confirmation</a></div>
+        {% endif %}
+      </div>
+
+      <div class="panel panel-info">
+        <div class="panel-heading">Statistics</div>
+        <div class="panel-body">Member since: {{ current_user.registered_on.strftime("%A %B %d, %Y") }}</div>
+        {% if current_user.last_logged_in != None %}
+          <div class="panel-body">Last Logged In: {{ current_user.last_logged_in.strftime("%A %B %d, %Y") }}</div>
+        {% else %}
+          <div class="panel-body">First time logged in. Welcome!</div>
+        {% endif %}
+        {% if current_user.email_confirmed %}
+          <div class="panel-body">Email confirmed on: {{ current_user.email_confirmed_on.strftime("%A %B %d, %Y") }}!</div>
+        {% else %}
+          <div class="panel-body">Email has not been confirmed! Please confirm to become a Member</div>
+        {% endif %}
+      </div>
+    </div>
+    {% if member %}
+    <div class="col-sm-6">
+      <div class="panel panel-info">
+      <div class="panel-heading"><h3>Your Membership info</h3></div>
+      <div class="panel-body"><p>First Name: {{ member.first_name }}</p></div>
+      <div class="panel-body"><p>Last Name: {{ member.last_name }}</p></div>
+      <div class="panel-body"><p>Email: {{ member.user_email }}</p></div>
+      <div class="panel-body"><p>Phone Number: {{ member.phone_number }}</p></div>
+      <div class="panel-body"><p>Category: {{ member.category }}</p></div>      
+      {% if member.membership_confirmed %}
+      <div class="panel-body"><p>Activated on: {{ member.membership_confirmed_on.strftime("%A %B %d, %Y") }}</p></div>
+      <div class="panel-body"><p>Expiration Date: {{ member.membership_duration.strftime("%A %B %d, %Y") }}</p></div> 
+      <div class="panel-body"><p>Remaining days: {{  member.membership_duration - today }}</p></div>           
+      {% else %} 
+      <div class="panel-body"><p>You will be activated soon!</p></div>
+      {% endif %}                
+
+    </div>
+    </div>
+    {% endif %}
+  </div>
+</div>
+
+{% endblock %}

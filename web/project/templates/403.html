@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+
+{% block content %}
+<!-- ======= Top Page Section ======= -->
+<section style="padding-top: 100px;">
+    <div class="container position-center text-center" data-aos="zoom-in" data-aos-delay="100">
+  <div class="container error-div">
+  <h1>Forbidden</h1>
+  <h4>You don't have the permission to access the requested resource. It is either read-protected or not readable by the server.</h4>
+  <h4><a href="{{ url_for('services.index') }}">IT-365</a></h4>
+  </div>
+    </div>
+</section><!-- End Top Page -->
+  
+
+
+{% endblock %}

@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+{% block content %}
+
+<!-- ======= Top Page Section ======= -->
+<section style="padding-top: 100px;">
+    <div class="container position-center text-center" data-aos="zoom-in" data-aos-delay="100">
+      <div class="row">
+        <div class="col-sm-12">    
+          <h1 class="top-div-h2"><a href="{{url_for('services.get_hitron_cameras_file')}}">Coffee Export Services</a></h1>      
+        </div>
+      </div>
+    </div>
+</section><!-- End Top Page -->
+
+
+<section>
+<div class="container">
+  <!-- Content here -->
+
+    <div class="row about-us-div"> 
+      <div class="col-sm-6"><img class="img-fluid" src="static/coffee.jpg" alt="profile" ></div>
+
+      <div class="col-sm-6 about-us-div-1">
+      <h3>Coffee Services Available For You</h3>
+
+         <p class="page-paragraph">We do coffee exports. The best quality on the market!
+         Our duty is Serving customers 24/7 we are the best choice for coffee services in the Country.</p>
+
+      
+      </div>
+    </div>
+   
+</div>
+</section>
+
+<section>
+<div class="container">
+  <!-- Content here -->
+
+      <div class="row">
+        <div class="col-sm-12">    
+          <h2 class="position-center text-center">Watch the coffee video!</h2>      
+        </div>
+    <div class="col-sm-12">
+      <a href="#"> 
+      <div class="panel panel-primary panel-box">
+       <iframe class="embed-responsive-item img-fluid" style="width: 180vh; height: 80vh;" src="https://www.youtube.com/embed/OYKmKjkTkrM" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+      </a>
+    </div>
+  </div>
+</div>  
+</section>
+
+{% endblock %}    

@@ -1,0 +1,152 @@
+{% extends "base.html" %}
+{% from "_form_macros.html" import render_errors %}
+{% block content %}
+
+
+  <!-- ======= Hero Section ======= -->
+  <section id="hero" class="d-flex justify-content-center align-items-center">
+    <div class="container position-relative" data-aos="zoom-in" data-aos-delay="100">
+      <h1>Nous faisons figure de leaders dans le domaine technologique</h1>
+      <h2>Nous plaçons les besoins de nos clients au cœur de nos actions, ce qui nous pousse à innover sans cesse.</h2>
+      <a href="{{ url_for('services.about_us') }}" class="btn-get-started">A propos</a>
+    </div>
+  </section><!-- End Hero -->
+
+  <main id="main">
+
+    <!-- ======= About Section ======= -->
+    <section id="about" class="about">
+      <div class="container" data-aos="fade-up">
+
+        <div class="row">
+          <div class="col-lg-6 order-1 order-lg-2" data-aos="fade-left" data-aos-delay="100">
+            <img src="static/onsite.jpg" class="img-fluid" alt="" style="width: 80vh; max-height: 80vh; object-fit: cover;">
+          </div>
+          <div class="col-lg-6 pt-4 pt-lg-0 order-2 order-lg-1 content">
+            <h3>Nos Services</h3>
+            <p class="fst-italic">
+              IT-365 est une société d'ingénierie dans les secteurs de l'informatique et des télécoms qui propose des solutions de bout en bout.
+            </p>
+            <h5></h5>
+            <ul>
+              <li><i class="bi bi-check-circle"></i> Téléphonie IP ou VoIP </li>
+              <li><i class="bi bi-check-circle"></i> Cablage structure , cuivre, Fibre optique, ...</li>
+              <li><i class="bi bi-check-circle"></i> Réseaux internet et intranet </li>
+              <li><i class="bi bi-check-circle"></i> Installations des equipements de Réseaux</li>
+              <li><i class="bi bi-check-circle"></i> Consultations en informatique</li>
+              <li><i class="bi bi-check-circle"></i> Logiciels et web informatiques</li>
+            </ul>
+
+          </div>
+        </div>
+
+      </div>
+    </section><!-- End About Section -->
+
+
+    <!-- ======= Why Us Section ======= -->
+    <section id="why-us" class="why-us">
+      <div class="container" data-aos="fade-up">
+
+        <div class="row">
+          <div class="col-lg-4 d-flex align-items-stretch">
+            <div class="content">
+              <h3>Pouquoi nous?</h3>
+              <p>
+                
+La principale raison de travailler avec IT-365, est sa capacité à... , la qualité du travail et la rapidité d'exécution.
+              </p>
+              <div class="text-center">
+                <a href="#" class="more-btn">Learn More <i class="bx bx-chevron-right"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-8 d-flex align-items-stretch" data-aos="zoom-in" data-aos-delay="100">
+            <div class="icon-boxes d-flex flex-column justify-content-center">
+              <div class="row">
+                <div class="col-xl-4 d-flex align-items-stretch">
+                  <div class="icon-box mt-4 mt-xl-0">
+                    <i class="bx bx-receipt"></i>
+                    <h4>Equipe experimentée</h4>
+                    <p>On est une équipe devouée et experimentée</p>
+                  </div>
+                </div>
+                <div class="col-xl-4 d-flex align-items-stretch">
+                  <div class="icon-box mt-4 mt-xl-0">
+                    <i class="bx bx-cube-alt"></i>
+                    <h4>Les meilleurs outils</h4>
+                    <p>Oa possede les meilleurs outils!</p>
+                  </div>
+                </div>
+                <div class="col-xl-4 d-flex align-items-stretch">
+                  <div class="icon-box mt-4 mt-xl-0">
+                    <i class="bx bx-images"></i>
+                    <h4>Meilleure Qualité</h4>
+                    <p>Notre travail est de haute qualité</p>
+                  </div>
+                </div>
+              </div>
+            </div><!-- End .content-->
+          </div>
+        </div>
+
+      </div>
+    </section><!-- End Why Us Section -->
+
+    <!-- ======= Features Section ======= -->
+    <section id="features" class="features">
+      <div class="container" data-aos="fade-up">
+        <h2>Nos partenaires</h2>
+        <div class="row" data-aos="zoom-in" data-aos-delay="100">
+
+          <div class="col-lg-3 col-md-4 mt-4 mt-lg-0">
+            <div class="icon-box">
+              <!--<i class="ri-paint-brush-line" style="color: #e361ff;"></i>-->
+              <h1 class="logo me-auto">
+        <a href="{{ url_for('services.index') }}"><img src="{{url_for('static', filename='fusion.png')}}"  style="max-width: 100%;height: 30vh;object-fit: cover;"></a></h1>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-4 mt-4 mt-lg-0">
+            <div class="icon-box">
+              <!--<i class="ri-paint-brush-line" style="color: #e361ff;"></i>-->
+              <h1 class="logo me-auto">
+        <a href="{{ url_for('services.index') }}"><img src="{{url_for('static', filename='benado.png')}}" style="max-width: 100%;height: 30vh;object-fit: cover;"></a></h1>
+            </div>
+          </div>   
+                 
+          
+        </div>
+
+      </div>
+    </section><!-- End Features Section -->
+
+
+
+
+
+
+  <!-- ======= Hero Section ======= -->
+  <section id="hero" class="d-flex justify-content-center align-items-center" style="background-image: url('static/services.jpg');">
+    <div class="container position-relative" data-aos="zoom-in" data-aos-delay="100">
+      <h1>We provide different Services</h1>
+      <h2>We consider needs of our clients as the priority value which lead us to endless technical evolution</h2>
+      <a href="{{ url_for('services.our_services') }}" class="btn-get-started">Our Services</a>
+    </div>
+  </section><!-- End Hero -->
+
+
+
+
+
+
+
+
+
+
+
+  </main><!-- End #main -->
+
+ 
+
+ {% endblock %}  

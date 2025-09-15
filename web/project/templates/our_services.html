@@ -1,0 +1,106 @@
+
+{% extends "base.html" %}
+
+{% block content %}
+
+<!-- ======= Top Page Section ======= -->
+<section style="padding-top: 100px;">
+    <div class="container position-center text-center" data-aos="zoom-in" data-aos-delay="100">
+      <div class="row">
+        <div class="col-sm-12">    
+          <h1 class="top-div-h2">Nous offrons une large gamme de services à notre clientèle</h1>      
+        </div>
+      </div>
+    </div>
+</section><!-- End Top Page -->
+
+
+    <!-- ======= Services Section ======= -->
+    <section id="popular-courses" class="courses">
+      <div class="container" data-aos="fade-up">
+
+        <div class="section-title">
+          <h2>Services</h2>
+          <p>Nos Services</p>
+        </div>
+
+        <div class="row" data-aos="zoom-in" data-aos-delay="100">
+
+          <div class="col-lg-4 col-md-6 d-flex align-items-stretch">
+            <div class="course-item">
+              <img src="static/voip.jpg" class="img-fluid" alt="...">
+              <div class="course-content">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <h4>Téléphonie IP(Voip)</h4>
+                  <p class="price"><a href="{{url_for('services.contact_us')}}">Contact</p>
+                </div>
+
+               <h3><a href="{{url_for('services.voip_service')}}">Téléphonie IP(Voip)</a></h3>
+                <p>Nous offrons des services de téléphonie IP modernes qui vous permettent de communiquer partout, 
+                  simplement et à moindre coût. Avec nos solutions VoIP, dites adieu aux lignes traditionnelles 
+                  et profitez d’appels illimités, d’une qualité HD et d’outils professionnels adaptés à vos besoins.</p>
+                
+              </div>
+            </div>
+          </div> <!-- End Service Item-->
+
+          <div class="col-lg-4 col-md-6 d-flex align-items-stretch mt-4 mt-lg-0">
+            <div class="course-item">
+              <img src="static/reseaux.jpg" class="img-fluid" alt="..." style="max-height: 40vh;object-fit: cover;min-width: 50vh;">
+              <div class="course-content">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <h4>Réseaux</h4>
+                  <p class="price"><a href="{{url_for('services.contact_us')}}">Contact</p>
+                </div>
+
+                <h3><a href="{{url_for('services.reseaux_service')}}">Réseaux</a></h3>
+                <p>Nous proposons des services Internet et réseaux sécurisés, stables et évolutifs pour
+                   soutenir la croissance de votre entreprise. Que ce soit pour une PME, une grande organisation ou un 
+                   commerce de proximité, nos solutions garantissent performance, fiabilité et tranquillité d’esprit.</p>
+
+              </div>
+            </div>
+          </div> <!-- End Service Item-->
+
+          <div class="col-lg-4 col-md-6 d-flex align-items-stretch">
+            <div class="course-item">
+              <img src="static/cablage.png" class="img-fluid" alt="...">
+              <div class="course-content">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <h4>Cablage</h4>
+                  <p class="price"><a href="{{url_for('services.contact_us')}}">Contact</p>
+                </div>
+                <h3><a href="{{url_for('services.cablage_service')}}">Cablage</a></h3>
+                <p>Nous offrons des services complets de câblage structuré et de câblodistribution pour les entreprises, 
+                  commerces et organisations. Nos solutions garantissent une connectivité fiable, évolutive et conforme aux normes, 
+                  afin de soutenir vos besoins en télécommunications, Internet, VoIP et multimédia.</p>
+                
+              </div>
+            </div>
+          </div> <!-- End Service Item-->
+
+          <div class="col-lg-4 col-md-6 d-flex align-items-stretch mt-4 mt-md-0">
+            <div class="course-item">
+              <img src="static/informatique.jpg" class="img-fluid" alt="..." style="min-height: 40vh;object-fit: cover;">
+              <div class="course-content">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <h4>Informatique</h4>
+                  <p class="price"><a href="{{url_for('services.contact_us')}}">Contact</a></p>
+                </div>
+
+                <h3><a href="{{url_for('services.informatique_service')}}">Informatique</a></h3>
+                <p>Nous proposons des services informatiques complets adaptés aux besoins des entreprises 
+                  et des particuliers. De la gestion des infrastructures à la cybersécurité, en passant par le support technique et l’optimisation des systèmes, 
+                  notre équipe vous accompagne pour garantir performance, sécurité et efficacité.</p>
+
+              </div>
+            </div>
+          </div> <!-- End Service Item-->
+
+        </div>
+
+      </div>
+    </section><!-- End Popular Courses Section -->
+
+
+{% endblock %}
